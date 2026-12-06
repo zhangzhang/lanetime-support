@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaneTime: the AI lesson planner for swim instructors</title>
+<meta name="description" content="Jot each swimmer's availability in shorthand and LaneTime's AI pre-schedules your week. QR check-in, hours and earnings, and it all works offline.">
+<meta property="og:title" content="LaneTime: the AI lesson planner for swim instructors">
+<meta property="og:description" content="Jot availability in shorthand, let AI pre-schedule your week. QR check-in and hours tracking, all offline.">
+<meta property="og:image" content="https://zhangzhang.github.io/lanetime-support/media/en-02-ai-schedule.jpg">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  // English or Chinese: ?lang=zh / ?lang=en wins, otherwise the browser's language.
+  (function () {
+    var q = new URLSearchParams(location.search).get("lang");
+    var zh = q ? q.indexOf("zh") === 0 : (navigator.language || "").toLowerCase().indexOf("zh") === 0;
+    document.documentElement.lang = zh ? "zh-Hans" : "en";
+    if (zh) document.title = "LaneTime：游泳教练 AI 排课助手";
+  })();
+</script>
+</head>
+<body>
+
+<header class="hero" style="position: relative;">
+  <div class="lang-switch"><a href="?lang=en">English</a><a href="?lang=zh">简体中文</a></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="eyebrow"><img src="icon.png" alt="">LaneTime</div>
+
+      <div data-lang="en">
+        <h1>The AI lesson planner for the pool deck</h1>
+        <p class="lede">Jot each swimmer's availability the way you'd text it, like “Tu/Th 3:30+, sat am”.
+          LaneTime's AI turns it into a ready-to-review week of lessons. Then check swimmers in with a QR code.
+          Everything works with no signal.</p>
+        <span class="cta">Coming soon on the App Store</span>
+        <span class="cta-note">For iPhone · Premium adds pool and lane rentals</span>
+      </div>
+
+      <div data-lang="zh-Hans">
+        <h1>游泳教练的 AI 排课助手</h1>
+        <p class="lede">按你平时发消息的方式记下学员时间，比如“二四 3:30后，六上可”，LaneTime 的 AI 帮你整理清楚并预排一周课程。
+          学员到场扫码签到，没有信号也能用。</p>
+        <span class="cta">即将登陆 App Store</span>
+        <span class="cta-note">适用于 iPhone · 高级版支持泳池与泳道租用管理</span>
+      </div>
+    </div>
+
+    <div class="phone">
+      <video data-lang="en" src="media/en-1-ai.mp4" poster="media/en-1-ai-poster.jpg" autoplay muted loop playsinline
+             aria-label="LaneTime demo: AI rewrites shorthand notes and pre-schedules a week of lessons"></video>
+      <video data-lang="zh-Hans" src="media/zh-Hans-1-ai.mp4" poster="media/zh-Hans-1-ai-poster.jpg" autoplay muted loop playsinline
+             aria-label="LaneTime 演示：AI 整理速记备注并预排一周课程"></video>
+    </div>
+  </div>
+</header>
+
+<main style="max-width: none; padding: 0;">
+
+  <!-- Features -->
+  <div class="features" data-lang="en">
+    <div class="feature"><span class="pill-ai">AI</span><h3>Reads your shorthand</h3>
+      <p>“M/W 4+, no fri” or “wkdays 6p+, not tue”: one tap and AI writes it out as clear availability, without inventing anything.</p></div>
+    <div class="feature"><span class="pill-ai">AI</span><h3>Pre-schedules your week</h3>
+      <p>Pick a week, two or a month. AI fills your open slots, follows each swimmer's notes, books VIPs first and never double-books.</p></div>
+    <div class="feature"><span class="ico">📶</span><h3>Works with no signal</h3>
+      <p>Basement pool, outdoor deck: everything runs on your iPhone. On-device Apple Intelligence works offline too.</p></div>
+    <div class="feature"><span class="ico">🔳</span><h3>QR check-in</h3>
+      <p>Text each swimmer a personal QR code. Scan it on arrival and the lesson starts and is logged on its own.</p></div>
+    <div class="feature"><span class="ico">⏱️</span><h3>Hours and earnings, counted</h3>
+      <p>Weekly, bi-weekly and monthly totals per swimmer, priced at each swimmer's rate, ready for billing.</p></div>
+    <div class="feature"><span class="pill-premium">PREMIUM</span><h3>Plans around your lane rentals</h3>
+      <p>Track the pools and lanes you rent. Lessons are checked against your rental time, with travel warnings between facilities.</p></div>
+  </div>
+
+  <div class="features" data-lang="zh-Hans">
+    <div class="feature"><span class="pill-ai">AI</span><h3>读懂你的速记</h3>
+      <p>“一三 4点后，五不行”“工作日 6点后，不二”：轻点一下，AI 整理成清晰的时间安排，不会凭空添加内容。</p></div>
+    <div class="feature"><span class="pill-ai">AI</span><h3>预排一周课程</h3>
+      <p>选择 1 周、2 周或 1 个月，AI 把课程排进空闲时段，遵循每位学员的备注，优先安排 VIP，绝不重复排课。</p></div>
+    <div class="feature"><span class="ico">📶</span><h3>没信号也能用</h3>
+      <p>地下泳池、户外泳池都没问题：所有功能都在 iPhone 上运行，本机 Apple 智能离线也能用。</p></div>
+    <div class="feature"><span class="ico">🔳</span><h3>扫码签到</h3>
+      <p>给每位学员发送专属二维码，到场扫码即自动开课并记录。</p></div>
+    <div class="feature"><span class="ico">⏱️</span><h3>课时与收入，自动统计</h3>
+      <p>按周、双周、月统计每位学员的课时，并按课时费计算金额，结算更轻松。</p></div>
+    <div class="feature"><span class="pill-premium">高级版</span><h3>按租用时段排课</h3>
+      <p>管理租用的泳池和泳道，每节课自动核对租用时间，跨场馆连续上课时提醒路程时间。</p></div>
+  </div>
+
+  <!-- Screenshots -->
+  <div class="band" data-lang="en"><h2>See it in action</h2></div>
+  <div class="band" data-lang="zh-Hans"><h2>功能一览</h2></div>
+  <div class="shots" data-lang="en">
+    <img src="media/en-02-ai-schedule.jpg" alt="AI pre-schedules your week" loading="lazy">
+    <img src="media/en-03-ai-notes.jpg" alt="AI understands shorthand" loading="lazy">
+    <img src="media/en-01-schedule.jpg" alt="Your week, poolside" loading="lazy">
+    <img src="media/en-04-scan.jpg" alt="Scan in. Lesson starts." loading="lazy">
+    <img src="media/en-07-summary.jpg" alt="Hours and earnings, counted" loading="lazy">
+    <img src="media/en-09-add-slot.jpg" alt="Book inside your lane time" loading="lazy">
+  </div>
+  <div class="shots" data-lang="zh-Hans">
+    <img src="media/zh-Hans-02-ai-schedule.jpg" alt="AI 帮你预排一周课程" loading="lazy">
+    <img src="media/zh-Hans-03-ai-notes.jpg" alt="AI 读懂你的速记" loading="lazy">
+    <img src="media/zh-Hans-01-schedule.jpg" alt="一周课程，一目了然" loading="lazy">
+    <img src="media/zh-Hans-04-scan.jpg" alt="扫码签到，自动开课" loading="lazy">
+    <img src="media/zh-Hans-07-summary.jpg" alt="课时与收入，自动统计" loading="lazy">
+    <img src="media/zh-Hans-09-add-slot.jpg" alt="只在租用时段内排课" loading="lazy">
+  </div>
+
+  <!-- Privacy -->
+  <div class="band" data-lang="en">
+    <h2>Your swimmers' details stay on your iPhone</h2>
+    <p>No account, no server, no tracking. AI runs on your device with Apple Intelligence, or with your own Claude API key if you choose.
+      <a href="privacy.html">Read the privacy policy</a>.</p>
+  </div>
+  <div class="band" data-lang="zh-Hans">
+    <h2>学员信息只保存在你的 iPhone 上</h2>
+    <p>无需注册账号，没有服务器，不做跟踪。AI 通过 Apple 智能在本机运行，也可以选择使用你自己的 Claude API 密钥。
+      <a href="privacy.html">查看隐私政策</a>。</p>
+  </div>
+</main>
+
+<footer style="padding-top: 20px;">
+  <span data-lang="en">AI features need an iPhone with Apple Intelligence, or your own Claude API key.</span>
+  <span data-lang="zh-Hans">AI 功能需要支持 Apple 智能的 iPhone，或你自己的 Claude API 密钥。</span>
+  <br><br>
+  © 2026 LaneTime · <a href="index.html">Support · 支持</a> · <a href="privacy.html">Privacy · 隐私政策</a>
+</footer>
+</body>
+</html>
