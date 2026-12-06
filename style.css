@@ -1,0 +1,53 @@
+:root {
+  --deep: #06408c;
+  --teal: #00a8cc;
+  --ink: #12233a;
+  --muted: #5a6b80;
+  --card: #ffffff;
+  --bg: #f2f6fa;
+  --line: #dde6ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e8eef5; --muted: #9db0c4; --card: #14202e; --bg: #0b1520; --line: #24364a; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+header {
+  background: linear-gradient(180deg, var(--deep), var(--teal));
+  color: #fff;
+  padding: 48px 20px 40px;
+  text-align: center;
+}
+header img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+header h1 { margin: 14px 0 4px; font-size: 32px; letter-spacing: -0.01em; }
+header p { margin: 0; opacity: .9; }
+nav { margin-top: 18px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+nav a {
+  color: #fff; text-decoration: none; padding: 6px 14px; border-radius: 999px;
+  background: rgba(255,255,255,.16); font-size: 15px;
+}
+nav a[aria-current="page"] { background: #fff; color: var(--deep); font-weight: 600; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; }
+.lang { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 8px; font-size: 15px; }
+.lang a { color: var(--muted); }
+section.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px 24px; margin: 18px 0;
+}
+h2 { margin: 0 0 10px; font-size: 22px; }
+h3 { margin: 22px 0 6px; font-size: 18px; }
+section.card > h3:first-child { margin-top: 0; }
+p, li { color: var(--ink); }
+.muted { color: var(--muted); font-size: 15px; }
+a { color: var(--teal); }
+.contact {
+  display: inline-block; margin-top: 6px; padding: 10px 18px; border-radius: 12px;
+  background: var(--deep); color: #fff; text-decoration: none; font-weight: 600;
+}
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 20px 40px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
